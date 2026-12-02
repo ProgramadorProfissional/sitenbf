@@ -1,0 +1,26 @@
+NEXT BUSINESS FUTURE — SITE INSTITUCIONAL
+===========================================
+
+TECNOLOGIAS
+- HTML5: estrutura semântica e conteúdo.
+- CSS3: identidade visual, responsividade, animações e layout.
+- JavaScript: menu mobile, links personalizados para WhatsApp, ano automático e animações ao rolar a página.
+
+COMO EXECUTAR
+1. Extraia o arquivo ZIP.
+2. Abra a pasta NBF_SITE_REFEITO.
+3. Abra index.html em um navegador moderno.
+4. Para publicar, envie a pasta inteira para a hospedagem, mantendo os caminhos css/, js/ e assets/.
+
+PERSONALIZAÇÃO OBRIGATÓRIA ANTES DE PUBLICAR
+- WhatsApp: edite NBF_WHATSAPP no arquivo js/script.js. O número 55 11 98765-4321 está configurado como demonstrativo.
+- E-mail e telefone: o site exibe suporte@nbf.com e (11) 4000-2026, conforme os materiais enviados. Confirme que esses canais estão ativos.
+- Cases: Horizonte Comércio, Atlas Indústria, Vértice Soluções, Órbita Digital, Instituto Caminhos e Campo Forte Agro são empresas fictícias, criadas apenas para ilustrar possíveis aplicações. A própria página identifica os exemplos como fictícios. Não apresente esses nomes como clientes reais.
+- Planos atualizados: Básico R$ 89,90/mês e Avançado R$ 299,90/mês. A seção apresenta somente esses dois planos.
+- O botão de WhatsApp abre uma conversa com mensagem pronta. Ele não processa pagamentos nem contrata automaticamente um plano.
+
+CONTEÚDO E LIMITAÇÕES
+- A página foi construída a partir do material institucional e do flyer da NBF fornecidos na conversa.
+- Os gráficos da área principal são elementos ilustrativos de interface, não dados reais de clientes.
+- O site é institucional estático. Não inclui login, banco de dados, painel administrativo ou integração real com emissão fiscal.
+- Confirme a disponibilidade dos recursos e as condições comerciais dos planos antes de divulgar.
